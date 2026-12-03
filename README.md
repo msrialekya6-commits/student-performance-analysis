@@ -19,3 +19,6 @@ R2: (your value)   MAE: (your value)
 ## Key findings
 - Earlier grades (G1, G2) are the strongest predictors of the final grade
 - (add one more finding from your charts)
+## Charts
+![Correlation heatmap](images/02_correlation_heatmap.png)
+![Actual vs predicted](images/05_actual_vs_predicted.png)
